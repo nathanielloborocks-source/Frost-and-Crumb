@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Frost & Crumb</title>
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#d4af37">
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<section class="hero">
+  <h1>Frost & Crumb</h1>
+  <p>Luxury Cheesecakes</p>
+</section>
+
+<section class="menu">
+
+  <div class="item">
+    <div>
+      <h3>Lotus Biscoff</h3>
+      <p>₹200</p>
+    </div>
+    <button onclick="addToCart('Lotus Biscoff',200)">Add</button>
+  </div>
+
+  <div class="item">
+    <div>
+      <h3>Nutella</h3>
+      <p>₹230</p>
+    </div>
+    <button onclick="addToCart('Nutella',230)">Add</button>
+  </div>
+
+</section>
+
+<div class="cart-bar" onclick="toggleCart()">
+  🛒 View Cart • ₹<span id="total">0</span>
+</div>
+
+<div class="cart-popup" id="cartPopup">
+  <div class="drag-line"></div>
+  <h2>Your Order</h2>
+  <ul id="cart-items"></ul>
+  <button class="checkout" onclick="sendOrder()">Checkout</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
